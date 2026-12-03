@@ -1,0 +1,5 @@
+{
+  "release": "static",
+  "actor": "迁移值班（演练脚本）",
+  "note": "station_st8 由 Vite 开发代理过渡版切换到静态发布"
+}

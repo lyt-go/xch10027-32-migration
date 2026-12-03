@@ -1,0 +1,16 @@
+{
+  "root_http": 200,
+  "asset": "assets/index-BeHpKxoc.js",
+  "/station_register": {
+    "http": 200,
+    "spa": true
+  },
+  "/water_quality": {
+    "http": 200,
+    "spa": true
+  },
+  "/sampling/SJ-ST8-20261203-5372": {
+    "http": 200,
+    "spa": true
+  }
+}

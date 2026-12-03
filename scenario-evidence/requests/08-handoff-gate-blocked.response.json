@@ -1,0 +1,1 @@
+{"ok":false,"code":"COLLECTION_NOT_POSTED","message":"不能确认交班：送件号 SJ-ST8-20261203-5372 的水质记录尚未入账；交班待办已指向实际接手人「林接（接替人）」，单次上报成功提示不能视为采集完成","todo":{"station_key":"station_st8","station_name":"舟山第八站ST8","delivery_no":"SJ-ST8-20261203-5372","collection_status":"采集中","todo_owner":"林接（接替人）","reason":"凭据中的水质记录尚未入账（换端补写进行中）"}}

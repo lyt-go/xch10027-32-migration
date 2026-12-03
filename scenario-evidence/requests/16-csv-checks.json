@@ -1,0 +1,34 @@
+{
+  "water_quality.old-5173": {
+    "http": 200,
+    "bytes": 940,
+    "header_ok": true,
+    "data_rows": 8,
+    "delivery_hits": 1,
+    "sha256": "782088a20675bccada8352a063fc1e60eab6b26f4c1fb8e53224a4d312bdf8e5"
+  },
+  "water_quality.static-8000": {
+    "http": 200,
+    "bytes": 940,
+    "header_ok": true,
+    "data_rows": 8,
+    "delivery_hits": 1,
+    "sha256": "782088a20675bccada8352a063fc1e60eab6b26f4c1fb8e53224a4d312bdf8e5"
+  },
+  "station_register.old-5173": {
+    "http": 200,
+    "bytes": 1381,
+    "header_ok": true,
+    "data_rows": 9,
+    "delivery_hits": 0,
+    "sha256": "4650aa09a04202bf7c07432cdc01b2a509403f2106946cf9455d84d6843ada12"
+  },
+  "station_register.static-8000": {
+    "http": 200,
+    "bytes": 1381,
+    "header_ok": true,
+    "data_rows": 9,
+    "delivery_hits": 0,
+    "sha256": "4650aa09a04202bf7c07432cdc01b2a509403f2106946cf9455d84d6843ada12"
+  }
+}

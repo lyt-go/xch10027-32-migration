@@ -14,6 +14,8 @@
         </button>
       </div>
     </header>
+    <!-- 站点登记：交班人凭采样报送凭据确认本班采集完成（门禁由后端裁决） -->
+    <HandoffConfirmPanel v-if="meta.key === 'station_register'" />
     <!-- 跨模块数据看板: 仅特定模块展示 -->
     <div v-if="meta.key === 'station_register'" class="dashboard-panel">
       <h3 class="dash-title">海洋监测数据看板</h3>
@@ -149,6 +151,7 @@
 
 <script setup lang="ts">
 import { useWorkbench } from '@/composables/useWorkbench'
+import HandoffConfirmPanel from '@/components/HandoffConfirmPanel.vue'
 
 const props = defineProps<{ moduleKey: string }>()
 
@@ -174,6 +177,7 @@ const {
   openCreate,
   submitCreate,
   runAction,
+  reload,
 } = useWorkbench(props.moduleKey)
 </script>
 
